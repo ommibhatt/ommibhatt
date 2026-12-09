@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋🏻, I'm OM BHATT</h1>
 <p align="center">Senior Engineer – EEI & Former MES Engineer at BKT Tires | B.Tech in ECE (GLA University) 🔧</p>
-<p align="center">CTF Player (16th Rank – Bitguard Cybersecurity Hackathon 2.0), Shop-Floor Automation & Exploring New >
+<p align="center">CTF Player (16th Rank – Bitguard Cybersecurity Hackathon 2.0), Shop-Floor Automation & Exploring New </p>
 <p align="center">I like to code in C, Python. 🚀</p>
 <p align="center">
 <a href="https://linkedin.com/in/ombhatt-ece" target="_blank"><img alt="" src="https://img.shields.io/badge/LinkedIn-000?logo=linkedin&logoColor=0A66C2&style=for-the-badge" style="vertical-align:center" /></a>
