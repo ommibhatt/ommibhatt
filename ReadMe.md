@@ -1,4 +1,4 @@
-h1 align="center"> Hi 👋🏻, I'm OM BHATT </h1>
+<h1 align="center"> Hi 👋🏻, I'm OM BHATT </h1>
 <p align="center">Senior Engineer – EEI & former MES Engineer at BKT Tires | B.Tech in ECE (GLA University) 🔧</p>
 <p align="center">CTF player (16th Rank – Bitguard Cybersecurity Hackathon 2.0), shop-floor automation & exploring new technologies ⚡</p>
 <p align="center">I code in C, Python & build with industrial systems, IoT & analytics 🚀</p>
