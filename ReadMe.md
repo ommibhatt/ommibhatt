@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋🏻, I'm OM BHATT</h1>
-<p align="center">Senior Engineer – EEI & Former MES Engineer at BKT Tires | B.Tech in ECE (GLA University) 🔧</p>
+<p align="center">Senior Engineer – EEI & Former MES Engineer at BKT Tires | B.Tech in ECE (GLA University)</p>
 <p align="center">CTF Player (16th Rank – Bitguard Cybersecurity Hackathon 2.0), Shop-Floor Automation & Exploring New </p>
 <p align="center">I like to code in C, Python. 🚀</p>
 <p align="center">
